@@ -14,9 +14,8 @@ Her proje bir iş sorusuyla başlıyor.
 | --- | --- | --- |
 | [Satış Performans Paneli](https://github.com/aliberkkirak/kirak-satis-paneli) | Büyüyor muyuz, büyümeyi hangi bölge taşıyor? | Power BI · Power Query · DAX |
 | [İade Analizi](https://github.com/aliberkkirak/kirak-iade-analizi) | Hangi ürün ve bölge daha çok geri dönüyor, neden? | Power BI · DAX |
+| [Bütçe ve Gerçekleşen](https://github.com/aliberkkirak/kirak-butce-gerceklesen) | Plandan hangi ay ve bölgede, ne kadar saptık? | Excel |
 | [Müşteri Değer Analizi](https://github.com/aliberkkirak/musteri-deger-analizi) | Ciromuzun çoğunu hangi müşteriler getiriyor? | SQL Server |
-
-Yakında: Bütçe ve Gerçekleşen (Excel).
 
 ### İletişim
 
